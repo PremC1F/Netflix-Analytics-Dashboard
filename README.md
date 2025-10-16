@@ -515,18 +515,6 @@ Contributions welcome! Please follow these guidelines:
 
 ---
 
-## 📝 License
-
-MIT License - see LICENSE file for details
-
----
-
-## 👥 Authors
-
-**Analytics Platform Team**
-
----
-
 ## 🙏 Acknowledgments
 
 - Netflix Engineering Blog for inspiration
@@ -534,19 +522,6 @@ MIT License - see LICENSE file for details
 - Facebook Prophet for time series forecasting
 - Streamlit for dashboard framework
 - Open source community
-
----
-
-## 📞 Support
-
-For issues, questions, or contributions:
-- 📧 Email: analytics-team@company.com
-- 🐛 Issues: GitHub Issues
-- 💬 Discussions: GitHub Discussions
-
----
-
-**Built with ❤️ for Netflix-scale streaming analytics**
 
 ---
 
