@@ -150,7 +150,7 @@ pytest tests/ --cov=src --cov-report=html
 
 ---
 
-## 📖 Usage Examples
+## Usage Examples
 
 ### 1. Starting Real-Time Monitoring
 
