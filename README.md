@@ -1,4 +1,4 @@
-# 🎬 Netflix Real-Time Analytics Dashboard
+# Netflix Real-Time Analytics Dashboard
 
 **Production-ready real-time analytics platform with ML-powered anomaly detection for streaming metrics.**
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 📊 Project Overview
+## Project Overview
 
 A comprehensive real-time analytics dashboard designed for Netflix-scale streaming metrics monitoring. Features ML-powered anomaly detection, time series forecasting, intelligent alerting, and business impact analytics.
 
@@ -24,7 +24,7 @@ A comprehensive real-time analytics dashboard designed for Netflix-scale streami
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
